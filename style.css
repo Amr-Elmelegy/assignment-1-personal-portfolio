@@ -1,0 +1,185 @@
+html {
+  direction: ltr;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0px;
+}
+
+.content {
+  /* height: 100vh; */
+  background-color: lightgrey;
+}
+
+.section-1 {
+  background-color: darkblue;
+  border-radius: 30px;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+.section-1 p {
+  font-size: larger;
+  font-weight: 600;
+  text-align: center;
+  color: cornflowerblue;
+}
+
+.child {
+  /* background-color: tomato; */
+  width: 25%;
+  text-align: center;
+  float: left;
+  padding: 10px;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+a {
+  display: inline-block;
+  background-color: cornflowerblue;
+  border-radius: 10px;
+  padding: 3px;
+  margin-bottom: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+.section-2 {
+  margin-top: 5px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+.section-2 .parent-1 .left {
+  width: 15%;
+  float: left;
+}
+
+.section-2 .parent-1 .right {
+  width: 85%;
+  float: left;
+}
+
+h2 {
+  padding-top: 20px;
+  color: darkblue;
+  margin-left: 50px;
+}
+
+.left img {
+  margin-top: 10px;
+  margin-left: 40px;
+  width: 100px;
+  border-radius: 50%;
+}
+
+.parent-1 .right p {
+  margin-top: 20px;
+  text-align: left;
+  color: black;
+}
+
+.parent-1 .right button {
+  margin-top: 20px;
+  background-color: darkblue;
+  color: white;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.section-3 {
+  margin-top: 5px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+.section-3 p {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.item {
+  background-color: lightcyan;
+  width: 300px;
+  height: 100px;
+  text-align: left;
+  float: left;
+  border-radius: 10px;
+  padding: 20px;
+  margin-right: 25px;
+}
+
+.section-4 {
+  margin-top: 5px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 30px;
+}
+
+.parent-3 {
+  width: 100%;
+  background-color: lightcyan;
+  border-left: 3px solid darkblue;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.section-4 .parent-3 .left {
+  width: 15%;
+  float: left;
+}
+
+.section-4 .parent-3 .right {
+  width: 85%;
+  float: left;
+}
+
+.parent-3 .left img {
+  margin-top: 10px;
+  margin-left: 30px;
+  width: 50px;
+  height: 50px;
+}
+
+.parent-3 h3 {
+  margin-top: 15px;
+}
+
+.section-5 {
+  margin-top: 8px;
+  background-color: darkblue;
+  border-radius: 30px;
+}
+
+.section-5 h2 {
+  color: white;
+}
+
+.section-5 p {
+  color: white;
+  margin-top: 15px;
+  margin-left: 50px;
+}
+
+button {
+  display: inline-block;
+  background-color: cornflowerblue;
+  border-radius: 8px;
+  padding: 3px;
+  margin: 15px;
+  color: white;
+  text-decoration: none;
+}
